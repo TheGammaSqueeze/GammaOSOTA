@@ -2,13 +2,13 @@
  "modules": [
   {
    "name": "azahar-nano",
-   "version": "1.0.26",
+   "version": "1.0.27",
    "platform": 1,
-   "built": 1797786968,
-   "size": 32916041,
-   "sha256": "b80d1d110b1bd8e34a6d6ed78c4fe94c9fe1de6822191cbb04499a2d5529ce10",
-   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.26.gmod",
-   "changes": "1.0.26: the RG DS Plus no longer freezes after a fast forward and a save state load, or when a game starts with an empty shader cache. Helper threads (shader compiles, save state loading) no longer inherit the emulation thread's real-time priority and CPU, which on the Plus could starve a thread holding a system lock. The same speed, with fewer long frames. Freshly trained speed profile. Known issue: Donkey Kong Country Returns 3D stops drawing after a save state is loaded while native CPU execution is on; turn native execution off for that game until the fix."
+   "built": 1797792666,
+   "size": 32914518,
+   "sha256": "8bc694b29b249a3686c2717817b1a80c5368010e2ba4b8c5badec8fb6cf4fd5f",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.27.gmod",
+   "changes": "1.0.27: Donkey Kong Country Returns 3D keeps playing after a save state is loaded with native CPU execution on (it stopped drawing after any load). After a load the first moments run in the recompiler, then native execution takes over again; the same speed after the load (measured in Luigi's Mansion: Dark Moon). Includes 1.0.26: the RG DS Plus no longer freezes after a fast forward and a save state load, or with an empty shader cache."
   },
   {
    "name": "gammaos-nano",
