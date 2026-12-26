@@ -22,13 +22,13 @@
   },
   {
    "name": "gammaos-nano",
-   "version": "1.0.10",
+   "version": "1.0.11",
    "platform": 1,
-   "built": 1798296866,
-   "size": 5564530,
-   "sha256": "657e52db69151455d80443c577e41694b7481b108e1f69ca5c77e479faa3d66b",
-   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/gammaos-nano-1.0.10.gmod",
-   "changes": "1.0.10: A picture named like a game is now used as its cover when nothing was scraped for it. Put Mario Kart.png next to Mario Kart.gba in an Imgs folder beside the games, or in the Boxart Folder (also in a folder there named like the games' folder). PNG and JPG, upper or lower case. A scraped or hand-picked cover still wins, and a scrape of missing art leaves these games alone."
+   "built": 1798325080,
+   "size": 5595104,
+   "sha256": "0c51f6220e60437258bbe4d91898f4ec532fe727b9a966253c7c11013e05c8c4",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/gammaos-nano-1.0.11.gmod",
+   "changes": "1.0.11: Component Updates has a new entry, Versions and Changes: every earlier version of each component with what it changed, and any of them that fits your system software can be installed in place of the one in use, as can the version that came with the system software. A version you pick on purpose is no longer asked about after every start. Fixed: an emulator data folder that was set to the whole internal storage or SD card (the setting then showed 0) could not be changed any more. It can be moved to a folder again, only the emulator's own files move, and a whole storage is no longer accepted as a data folder."
   },
   {
    "name": "melonds-nano",
@@ -65,5 +65,425 @@
     "channel": "experimental"
    }
   ]
- }
+ },
+ "history": [
+  {
+   "name": "azahar-nano",
+   "version": "1.0.34",
+   "platform": 1,
+   "built": 1798306555,
+   "size": 33215279,
+   "sha256": "c78d6ecd8f46b50f603e80d17577a0e5fd387db783e0d974090654d494566e02",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.34.gmod",
+   "changes": "1.0.34: save folders are open to sync apps and file managers from the moment a game makes them. Folders a game made while it ran could be read but not written until the next game start, so Syncthing reported \"folder marker missing\" and a file manager or a computer could not replace or delete a save.",
+   "channel": "stable"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.33",
+   "platform": 1,
+   "built": 1798296869,
+   "size": 33214973,
+   "sha256": "342b3f71a0422dcda9b0de124f85990d7afde9d6dea3ac195f63867232929a70",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.33.gmod",
+   "changes": "1.0.33: New Display option Pixel Perfect Scaling (off by default): each screen is shown at a whole multiple of the 3DS picture, so the lines of an LCD shader all have the same width on panels like the Duo Lite's top screen. The picture is smaller, demanding games can lose a few frames a second with an LCD shader on, and it applies the next time the game is started. New: Take Screenshot in the menu and as a shortcut (no button set by default). Pictures go to Pictures/Screenshots.",
+   "channel": "stable"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.32",
+   "platform": 1,
+   "built": 1798280252,
+   "size": 33135759,
+   "sha256": "08a81283b21085462627e7c7680e24608b9e4ee4a8494d9118f277dca9a96d01",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.32.gmod",
+   "changes": "1.0.32: The Legend of Zelda: Majora's Mask 3D no longer shows a black screen on the RG DS and RG DS Plus with Native CPU (NCE) on. The game waited for a helper thread of the emulator that could not run beside the emulation thread; helper threads now start on every CPU. Other games measured at the same speed as before on the RG DS and the Duo Lite. If you turned NCE off for this game, you can turn it back on.",
+   "channel": "stable"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.27",
+   "platform": 1,
+   "built": 1797792666,
+   "size": 32914518,
+   "sha256": "8bc694b29b249a3686c2717817b1a80c5368010e2ba4b8c5badec8fb6cf4fd5f",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.27.gmod",
+   "changes": "1.0.27: Donkey Kong Country Returns 3D keeps playing after a save state is loaded with native CPU execution on (it stopped drawing after any load). After a load the first moments run in the recompiler, then native execution takes over again; the same speed after the load (measured in Luigi's Mansion: Dark Moon). Includes 1.0.26: the RG DS Plus no longer freezes after a fast forward and a save state load, or with an empty shader cache.",
+   "channel": "stable"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.26",
+   "platform": 1,
+   "built": 1797786968,
+   "size": 32916041,
+   "sha256": "b80d1d110b1bd8e34a6d6ed78c4fe94c9fe1de6822191cbb04499a2d5529ce10",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.26.gmod",
+   "changes": "1.0.26: the RG DS Plus no longer freezes after a fast forward and a save state load, or when a game starts with an empty shader cache. Helper threads (shader compiles, save state loading) no longer inherit the emulation thread's real-time priority and CPU, which on the Plus could starve a thread holding a system lock. The same speed, with fewer long frames. Freshly trained speed profile. Known issue: Donkey Kong Country Returns 3D stops drawing after a save state is loaded while native CPU execution is on; turn native execution off for that game until the fix.",
+   "channel": "stable"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.25",
+   "platform": 1,
+   "built": 1797757528,
+   "size": 33009647,
+   "sha256": "80f0c87951847c7b5758caa39e5b19d0e6543407fe1213f4b173ed144ba34f9f",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.25.gmod",
+   "changes": "Experimental 1.0.25: Castlevania: Lords of Shadow - Mirror of Fate and Metroid: Samus Returns are back at full speed on the Duo Lite. An old default had switched off the right-eye draw skip, so these games drew both eyes and needed about twice the GPU work; this update turns the skip back on once (Castlevania at 1.5x: from about 40 to 56 fps, full emulated speed, half as many slow frames as azahar-rf). Native execution also does less work per system call (Kirby: Planet Robobot about 10 % lighter) and when the GPU takes pages back (Luigi's Mansion steadier on the RG DS Plus), and azahar-rf's CPU recompiler can be picked per game in the CPU Recompiler row.",
+   "channel": "experimental"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.23",
+   "platform": 1,
+   "built": 1797689444,
+   "size": 32191271,
+   "sha256": "22cd5d289ca272e8b019d943e9e4b9d53729eebee650996cb309462e98c15f14",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.23.gmod",
+   "changes": "Experimental 1.0.23: steadier frames on the RG DS and RG DS Plus. On consoles whose CPUs are all alike, the three busiest threads now each keep a CPU of their own instead of trading places many times a second: Luigi's Mansion has about 40 % fewer long frames on the RG DS Plus. The Duo Lite and the Duo are unchanged. Includes everything in 1.0.22.",
+   "channel": "experimental"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.22",
+   "platform": 1,
+   "built": 1797681062,
+   "size": 32190931,
+   "sha256": "0da5cf3b6d8a03e32647957e3b51d207d9e01e88c33e44f534193e76d9b8b64d",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.22.gmod",
+   "changes": "Experimental 1.0.22: less CPU time for the GPU work and a fresh speed profile. Command lists are handled with less work on the GPU thread, and the core is built with a profile trained on the Duo Lite and the RG DS Plus: Kirby: Planet Robobot keeps a steadier 60 on the RG DS Plus (frames shown on time 69-74 to 98-99 %), with more headroom on the Duo Lite. Includes everything in 1.0.21.",
+   "channel": "experimental"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.21",
+   "platform": 1,
+   "built": 1797626794,
+   "size": 32273340,
+   "sha256": "e994b630b895abc484336cc96888428fb7fcb06ccb59d88c1eb4a8680d31b73c",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.21.gmod",
+   "changes": "Experimental 1.0.21: faster lighting with the same picture. Lit surfaces are drawn with shaders written for what each scene's lights can actually add: Luigi's Mansion runs about a fifth faster in its heaviest rooms on the RG DS and RG DS Plus, and with more headroom on the Duo Lite. Includes the Metroid and Donkey Kong top screen fixes of 1.0.19 and 1.0.20.",
+   "channel": "experimental"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.20",
+   "platform": 1,
+   "built": 1797608699,
+   "size": 32273974,
+   "sha256": "ff4882eac3275fdf28e4433d284dac51f9fcc2450a8b247893ae5096bb664140",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.20.gmod",
+   "changes": "Experimental 1.0.20: fixes the black top screen of Donkey Kong Country Returns 3D and the top screen of Metroid: Samus Returns. Otherwise as 1.0.18: Castlevania Mirror of Fate much faster, Luigi's Mansion smoother, cheaper LCD screen effects with the same picture, and a trained core (5 to 15 percent less emulation CPU).",
+   "channel": "experimental"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.19",
+   "platform": 1,
+   "built": 1797602528,
+   "size": 32287376,
+   "sha256": "f55e5abe4d71563c4d4dba03f76be1c66a1f165ed30cec26942cec66cdbf0d89",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.19.gmod",
+   "changes": "Experimental 1.0.19: fixes the top screen of Metroid: Samus Returns (it stopped updating or stayed black in 1.0.17 and 1.0.18). Otherwise as 1.0.18: Castlevania Mirror of Fate much faster, Luigi's Mansion smoother, cheaper LCD screen effects with the same picture, and a trained core (5 to 15 percent less emulation CPU).",
+   "channel": "experimental"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.18",
+   "platform": 1,
+   "built": 1797598501,
+   "size": 32286679,
+   "sha256": "4413e667d716a1b77f84e0b478974e98a6b2777addde2504d4bb6612ee84bff2",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.18.gmod",
+   "changes": "Experimental 1.0.18: Castlevania Mirror of Fate much faster (the right eye is no longer drawn or copied), Luigi's Mansion smoother (lighter lit shaders on Adreno, a heavy room fixed, frame skip lets go sooner), cheaper LCD screen effects with the same picture, and a freshly trained core (5 to 15 percent less emulation CPU).",
+   "channel": "experimental"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.14",
+   "platform": 1,
+   "built": 1797547090,
+   "size": 32536604,
+   "sha256": "895789083295e3b3c1ac425c210570ec7675a88ae5792c771c24139f58cc82a5",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.14.gmod",
+   "changes": "Experimental 1.0.14: the same as 1.0.13 with the emulator core built without profile-guided optimisation. The game's code runs natively inside the emulator, faster Luigi's Mansion lighting, Ridge Racer 3D races fixed.",
+   "channel": "experimental"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.13",
+   "platform": 1,
+   "built": 1797543339,
+   "size": 32292741,
+   "sha256": "99872e2b4362337d752adec192afb6ff1a6568446f137fdbe1eb94b2920f5001",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.13.gmod",
+   "changes": "Experimental: the game's code runs natively inside the emulator, faster Luigi's Mansion lighting, Ridge Racer 3D races fixed.",
+   "channel": "experimental"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.11",
+   "platform": 1,
+   "built": 1797163854,
+   "size": 31854169,
+   "sha256": "22a29fbce419009453ceedf32eb38177932f92cd776445e02e07f08beedc74c7",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.11.gmod",
+   "changes": "Ridge Racer 3D runs at its full fast forward speed again (1.0.10 had slowed it). The Legend of Zelda: Majora's Mask 3D still starts.",
+   "channel": "stable"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.10",
+   "platform": 1,
+   "built": 1797158609,
+   "size": 31852281,
+   "sha256": "4a09ac030f699bde4d4b2f26e03736886972707eca22fd86970761fb8927b10f",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.10.gmod",
+   "changes": "The Legend of Zelda: Majora's Mask 3D starts instead of staying on a black screen: copies and fills whose result the game reads back are now reported done only once they are done. The optimisation profile is trained again on the Duo Lite and the RG DS Plus, with the native CPU core on and off.",
+   "channel": "stable"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.9",
+   "platform": 1,
+   "built": 1797081165,
+   "size": 31821880,
+   "sha256": "4d132ba9fe346a0f46e801c5656de54fcdd4d58dc7bd1f6fb1f43d772db58e73",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.9.gmod",
+   "changes": "Shader Alignment: LCD shaders can follow the screen's own pixels, every line the same width at any scale. Also everything from 1.0.8: Resident Evil Revelations and other games at full speed, faster fast forward, Monster Hunter XX's hunter steady, and the tested settings for the Retroid Pocket Duo Lite and the RG DS Plus.",
+   "channel": "stable"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.8",
+   "platform": 1,
+   "built": 1797019516,
+   "size": 31820920,
+   "sha256": "55820d0f69e3f35b3375f2429a4e42c5cd0a9017cc48dd3798e6a61e272acae9",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.8.gmod",
+   "changes": "Fixes games that showed only a few frames a second while the speed read 100% (Resident Evil Revelations), slow fast forward in games like Sonic Generations and the hunter flickering dark in Monster Hunter XX. Smoother 3D games: far fewer stutters while shaders build, new Frame Skip choices that apply while you play, a memory leak fixed. On its first start the emulator moves the Retroid Pocket Duo Lite and the RG DS Plus to the settings each is tested with.",
+   "channel": "stable"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.7",
+   "platform": 1,
+   "built": 1797015022,
+   "size": 31820821,
+   "sha256": "cf88c8b45b171706c7ff290a113cd2551aae6730e54ae73413fc70426b0ff5a7",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.7.gmod",
+   "changes": "Fixes games that showed only a few frames a second while the speed read 100% (Resident Evil Revelations) and slow fast forward in games like Sonic Generations. Smoother 3D games: far fewer stutters while shaders build, new Frame Skip choices that apply while you play, a memory leak fixed. On its first start the emulator moves the Retroid Pocket Duo Lite and the RG DS Plus to the settings each is tested with.",
+   "channel": "stable"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.6",
+   "platform": 1,
+   "built": 1797012963,
+   "size": 31820825,
+   "sha256": "cc94516b73b866dfb3caa073945f7865101e7cf04538c35a77149be016109e2f",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.6.gmod",
+   "changes": "Fixes games that showed only a few frames a second while the speed read 100% (Resident Evil Revelations). Smoother 3D games: far fewer stutters while shaders build, new Frame Skip choices that apply while you play, a memory leak fixed. On its first start the emulator moves the Retroid Pocket Duo Lite and the RG DS Plus to the settings each is tested with.",
+   "channel": "stable"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.5",
+   "platform": 1,
+   "built": 1797011127,
+   "size": 31827663,
+   "sha256": "2318fcfeab2a61a801834d7d585facb7d508aedd4ee9309d79c11c38e4b65c74",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.5.gmod",
+   "changes": "Smoother 3D games: far fewer stutters while shaders build, new Frame Skip choices that apply while you play, and a memory leak that could close a game is fixed. On its first start the emulator moves the Retroid Pocket Duo Lite and the RG DS Plus to the settings each is tested with (GPU driver, resolution, shader cache on), and the Luigi's Mansion games start with their own setup.",
+   "channel": "stable"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.4",
+   "platform": 1,
+   "built": 1797010338,
+   "size": 31825064,
+   "sha256": "4cdc832ca1ed4f9499ea14f67f2779e9668a9b016cd9a1663f6578feaa54a255",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.4.gmod",
+   "changes": "Smoother 3D games on the Retroid Pocket Duo Lite: far fewer stutters while shaders build, new Frame Skip choices that apply while you play, and a memory leak that could close a game is fixed. On its first start the emulator moves the console to the tested settings (GPU driver, 1.5x resolution with Dynamic Resolution), and the Luigi's Mansion games start with their own setup.",
+   "channel": "stable"
+  },
+  {
+   "name": "azahar-nano",
+   "version": "1.0.1",
+   "platform": 1,
+   "built": 1795742364,
+   "size": 12602801,
+   "sha256": "8feb19f2a4cb8c5b62ddbdaab6a749123656bb3fd08901a3f5f306fb13105c19",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/azahar-nano-1.0.1.gmod",
+   "changes": "Faster 3D games and shader compiles: the right eye is skipped again and shaders build on every core.",
+   "channel": "stable"
+  },
+  {
+   "name": "drastic-nano",
+   "version": "1.0.3",
+   "platform": 1,
+   "built": 1798296862,
+   "size": 808263,
+   "sha256": "b7fffcf9c8b18b27f0b5c372081afbd79cfa60d56fe664d0c48317cc7b746200",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/drastic-nano-1.0.3.gmod",
+   "changes": "1.0.3: Games no longer start in slow motion. About every second start, and a Reset or a state loaded with a shortcut, ran at about a third of full speed until the menu was opened once; that is fixed. New: Take Screenshot in the menu and as a shortcut (Hotkeys page, no button set by default). Pictures go to Pictures/Screenshots.",
+   "channel": "stable"
+  },
+  {
+   "name": "gammaos-nano",
+   "version": "1.0.11",
+   "platform": 1,
+   "built": 1798325080,
+   "size": 5595104,
+   "sha256": "0c51f6220e60437258bbe4d91898f4ec532fe727b9a966253c7c11013e05c8c4",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/gammaos-nano-1.0.11.gmod",
+   "changes": "1.0.11: Component Updates has a new entry, Versions and Changes: every earlier version of each component with what it changed, and any of them that fits your system software can be installed in place of the one in use, as can the version that came with the system software. A version you pick on purpose is no longer asked about after every start. Fixed: an emulator data folder that was set to the whole internal storage or SD card (the setting then showed 0) could not be changed any more. It can be moved to a folder again, only the emulator's own files move, and a whole storage is no longer accepted as a data folder.",
+   "channel": "stable"
+  },
+  {
+   "name": "gammaos-nano",
+   "version": "1.0.10",
+   "platform": 1,
+   "built": 1798296866,
+   "size": 5564530,
+   "sha256": "657e52db69151455d80443c577e41694b7481b108e1f69ca5c77e479faa3d66b",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/gammaos-nano-1.0.10.gmod",
+   "changes": "1.0.10: A picture named like a game is now used as its cover when nothing was scraped for it. Put Mario Kart.png next to Mario Kart.gba in an Imgs folder beside the games, or in the Boxart Folder (also in a folder there named like the games' folder). PNG and JPG, upper or lower case. A scraped or hand-picked cover still wins, and a scrape of missing art leaves these games alone.",
+   "channel": "stable"
+  },
+  {
+   "name": "gammaos-nano",
+   "version": "1.0.9",
+   "platform": 1,
+   "built": 1798286700,
+   "size": 5549988,
+   "sha256": "247fac83a3ba96f038e447f7ff3591e4c1d18d409be061b851a4beea54319aab",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/gammaos-nano-1.0.9.gmod",
+   "changes": "1.0.9: The home now tells you when a system update is on offer for your console, with Update and Ignore (once a day at most for the same update), as it already does for component updates. Box art is back after a restart when the Boxart Folder is one of your own (on the internal storage or an SD card): the covers no longer stay hidden until a game has been played, and a newly scraped cover no longer replaces the saved list of covers. Choosing a Boxart Folder that already holds covers keeps them. Fixes for 1.0.8: with Scan ROM Subfolders on, games taken off an SD card on a PC leave the list and new ones show without Rescan Games, and games that share a file name in folders of their own are all kept while the card is not ready; a game is listed once in Recently Played; large lists no longer slow down in ES-DE themes that count favourites.",
+   "channel": "stable"
+  },
+  {
+   "name": "gammaos-nano",
+   "version": "1.0.8",
+   "platform": 1,
+   "built": 1798261302,
+   "size": 5539825,
+   "sha256": "5a543b9a285f0542d9ea407cb39b36900c94dc91a8c28e0da1ec30379d1c6737",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/gammaos-nano-1.0.8.gmod",
+   "changes": "1.0.8: Games on an SD card no longer disappear from the lists shortly after a restart; until now they only came back after a game was played. Titles placed on the 3DS-style home stay there while the card is not ready yet (they could be removed for good), and Favorites and collections find a game whichever way its storage is named, so a game starred from Recently Played shows in Favorites. The lists also refresh by themselves again when the first console in the list is switched off.",
+   "channel": "stable"
+  },
+  {
+   "name": "gammaos-nano",
+   "version": "1.0.5",
+   "platform": 1,
+   "built": 1797763937,
+   "size": 5494285,
+   "sha256": "8458d98ad8413f40a6563ddca10367b2064718d949f87aae33843e38649a236d",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/gammaos-nano-1.0.5.gmod",
+   "changes": "When component updates are found, the home now asks with a small popup, like the RetroArch question, instead of a full-screen screen: the updates on offer, Ignore and Update. Update opens Settings > System Update > Update Components and starts the updates right away. An offer found while another popup is open now waits until it closes.",
+   "channel": "stable"
+  },
+  {
+   "name": "gammaos-nano",
+   "version": "1.0.4",
+   "platform": 1,
+   "built": 1797540922,
+   "size": 5492718,
+   "sha256": "e80e0075760260005ba644c7ee0e83e8bce3401eef5c0f764077a1bccd6f02ef",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/gammaos-nano-1.0.4.gmod",
+   "changes": "Update Components can offer two builds of a program: the stable one and an experimental one, each with its version and whether it is installed. Installing one takes the place of the other. When the home finds updates it now asks with two choices: Update Components, which opens that screen as Settings does, or Ignore.",
+   "channel": "stable"
+  },
+  {
+   "name": "gammaos-nano",
+   "version": "1.0.3",
+   "platform": 1,
+   "built": 1797160928,
+   "size": 5481761,
+   "sha256": "33bfc56d62f5584b1434c3b4fdf0b98e074a679e8389b72a428550146654c450",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/gammaos-nano-1.0.3.gmod",
+   "changes": "The home now looks for component updates in the background and offers them when it finds some. In the 3DS theme the settings popups and folders open and close with their full animation. On the Duo Lite the brightness slider and Select with Volume change both screens smoothly. The fixes for the 3DS theme and the brightness were found by jpe230.",
+   "channel": "stable"
+  },
+  {
+   "name": "gammaos-nano",
+   "version": "1.0.2",
+   "platform": 1,
+   "built": 1797081182,
+   "size": 4801448,
+   "sha256": "b43d19297dbb8f8a0d8b9637ad5d3732e03aa747eb429fba8f4ccc4363ef4597",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/gammaos-nano-1.0.2.gmod",
+   "changes": "3DS Menu theme: a game placed on the home grid no longer turns into another game after you play something.",
+   "channel": "stable"
+  },
+  {
+   "name": "melonds-nano",
+   "version": "1.0.15",
+   "platform": 1,
+   "built": 1798316567,
+   "size": 13012858,
+   "sha256": "96c691083982f4482d40619d54573bde7bfe77db31aa8956ce6dd2be9147f437",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/melonds-nano-1.0.15.gmod",
+   "changes": "1.0.15: fixes a crash on the Retroid Pocket Duo with motion smoothing on, where a game could close or freeze a few seconds after a 3D scene started (seen at the title of Diddy Kong Racing DS). Nothing changes on other consoles.",
+   "channel": "stable"
+  },
+  {
+   "name": "melonds-nano",
+   "version": "1.0.14",
+   "platform": 1,
+   "built": 1798312325,
+   "size": 13012897,
+   "sha256": "35cd05620061907890cbbec86b7bcde5ca6eabc6148852f69f8d6fb7df1e8b70",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/melonds-nano-1.0.14.gmod",
+   "changes": "1.0.14: Take Screenshot, as a row of the in-game menu and as a shortcut (Controls, Hotkeys; unbound until you bind it). The picture is the two DS screens alone, saved to Pictures/Screenshots beside the home's own screenshots, and a banner confirms it once the file is in place. Also new since the last component update: Quick Settings on a held power key, and a steady frame rate on White 2's stairs with motion smoothing. On a console that has not taken system update 1.5.2 yet, this also brings the melonds-nano that 1.5.2 ships.",
+   "channel": "stable"
+  },
+  {
+   "name": "melonds-nano",
+   "version": "1.0.5",
+   "platform": 1,
+   "built": 1797134882,
+   "size": 11344353,
+   "sha256": "3fb27b58e8c7c86a5c7f0ac916e97940bc1282908ab88c106c912a036f7723ea",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/melonds-nano-1.0.5.gmod",
+   "changes": "3D pieces that overlap at the same depth keep the DS's order while the scene moves: the trees of Pokemon Diamond and Pearl no longer shift over each other. Texels no longer flicker between neighbours on the Duo Lite (Adreno), textures sit on the DS's pixels at 1x, and the optimisation profiles are trained again on the RG DS, the RG DS Plus and the Duo Lite.",
+   "channel": "stable"
+  },
+  {
+   "name": "melonds-nano",
+   "version": "1.0.4",
+   "platform": 1,
+   "built": 1797081172,
+   "size": 11485652,
+   "sha256": "e5f916c6d8533aaaaffb8f91744fdaf77536fdfa37344d3a48595f5d03480aed",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/melonds-nano-1.0.4.gmod",
+   "changes": "The in-game menu no longer freezes the game for about two seconds when it first opens after a GPU driver update. Shader Alignment: LCD shaders can follow the screen's own pixels, every line the same width at any scale.",
+   "channel": "stable"
+  },
+  {
+   "name": "retroarch-nano",
+   "version": "1.0.4",
+   "platform": 1,
+   "built": 1798303561,
+   "size": 6431846,
+   "sha256": "33f5028cb980732e976212276f18175b02031007341dd1a23c6a40364d7fa066",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/retroarch-nano-1.0.4.gmod",
+   "changes": "1.0.4: Take Screenshot works now. The Quick Menu's Take Screenshot row and RetroArch's Screenshot hotkey (Settings, Input, Hotkeys; no button set by default) did nothing before; with the Control Centre's Screenshot tile they now save a picture of the game to Pictures/Screenshots, where the home's Photo column shows it, and \"Screenshot saved\" appears once the file is written.",
+   "channel": "stable"
+  },
+  {
+   "name": "retroarch-nano",
+   "version": "1.0.2",
+   "platform": 1,
+   "built": 1797081178,
+   "size": 6393048,
+   "sha256": "864863ff5525713f5378caa6e5c71fc67b4528cf56e5092cc667787ef59951d6",
+   "url": "https://github.com/TheGammaSqueeze/GammaOSNext/releases/download/modules/retroarch-nano-1.0.2.gmod",
+   "changes": "Threaded video is on by default (a choice you made in the menu is kept). Half Resolution, the first row of the Shader page: shaders run on a quarter of the pixels, doubled sharply to the screen, for shaders that are too heavy at full resolution.",
+   "channel": "stable"
+  }
+ ]
 }
